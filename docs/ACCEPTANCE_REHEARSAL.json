@@ -1,0 +1,192 @@
+{
+  "scope": "Automated service-level demonstration rehearsal, not manual desktop acceptance",
+  "steps": [
+    {
+      "step": 1,
+      "action": "Authenticate fictional administrator",
+      "result": "passed",
+      "evidence": "Administrator"
+    },
+    {
+      "step": 2,
+      "action": "Load inventory and training",
+      "result": "passed",
+      "evidence": {
+        "devices": 50,
+        "exercises": 40
+      }
+    },
+    {
+      "step": 3,
+      "action": "Import 500 synthetic events",
+      "result": "passed",
+      "evidence": {
+        "inserted": 500,
+        "duplicates": 0,
+        "errors": [],
+        "duration_seconds": 0.0164,
+        "events_per_second": 30399.39
+      }
+    },
+    {
+      "step": 4,
+      "action": "Replay without duplicate effects",
+      "result": "passed",
+      "evidence": {
+        "inserted": 0,
+        "duplicates": 500,
+        "errors": [],
+        "duration_seconds": 0.0158,
+        "events_per_second": 0.0
+      }
+    },
+    {
+      "step": 5,
+      "action": "Window detection and supporting evidence",
+      "result": "passed",
+      "evidence": {
+        "alerts": 5,
+        "hits": 8,
+        "risk": {
+          "score": 72.5,
+          "classification": "High",
+          "contributions": {
+            "severity": 24.0,
+            "confidence": 22.5,
+            "asset": 6.0,
+            "frequency": 12.0,
+            "impact": 8.0
+          },
+          "factors": {
+            "severity": 0.8,
+            "confidence": 0.9,
+            "asset": 0.3,
+            "frequency": 0.8,
+            "impact": 0.8
+          },
+          "limitation": "Project-defined heuristic; not a calibrated probability"
+        }
+      }
+    },
+    {
+      "step": 6,
+      "action": "Create, assign and investigate case",
+      "result": "passed",
+      "evidence": {
+        "id": "INC-80d0fd05b1be0411",
+        "events": 8
+      }
+    },
+    {
+      "step": 7,
+      "action": "Explain evidence with offline fallback",
+      "result": "passed",
+      "evidence": {
+        "agent": "Investigation assistant",
+        "mode": "Deterministic offline fallback",
+        "algorithm": "Cosine keyword retrieval and verified evidence identifiers",
+        "evidence_ids": [
+          "demo-42-0",
+          "demo-42-1",
+          "demo-42-2",
+          "demo-42-3",
+          "demo-42-4",
+          "demo-42-5",
+          "demo-42-6",
+          "demo-42-7"
+        ],
+        "references": [
+          {
+            "id": "DOC-3",
+            "title": "Incident response",
+            "score": 0.3441,
+            "excerpt": "Preserve evidence. Assign an investigator. Document findings. Approve simulated containment. Resolve and close with a recorded timeline."
+          }
+        ],
+        "summary": "Relevant educational material: Preserve evidence. Assign an investigator. Document findings. Approve simulated containment. Resolve and close with a recorded timeline.",
+        "limitations": "No LLM is connected. No autonomous commands, network access or automatic incident decisions.",
+        "confidence": null
+      }
+    },
+    {
+      "step": 8,
+      "action": "Approve simulated isolation",
+      "result": "passed",
+      "evidence": {
+        "id": "RSP-a5a4d10edecd0592",
+        "status": "Executed"
+      }
+    },
+    {
+      "step": 9,
+      "action": "Roll back fictional device change",
+      "result": "passed",
+      "evidence": {
+        "id": "RSP-a5a4d10edecd0592",
+        "status": "Rolled back"
+      }
+    },
+    {
+      "step": 10,
+      "action": "Resolve, close and export incident",
+      "result": "passed",
+      "evidence": {
+        "bytes": 6380,
+        "format": "JSON"
+      }
+    },
+    {
+      "step": 11,
+      "action": "Analyze stored synthetic activity",
+      "result": "passed",
+      "evidence": "Population z-score, IQR and EWMA; descriptive analysis of synthetic activity only"
+    },
+    {
+      "step": 12,
+      "action": "Eligibility fixture and certificate issuance",
+      "result": "passed",
+      "evidence": {
+        "certificate": "CERT-f63da212e60f0547",
+        "verified": {
+          "id": "CERT-f63da212e60f0547",
+          "issued": "2026-11-30T03:24:13.741270+00:00",
+          "eligibility_version": "1: lessons=4, exercises>=10, latest mean>=80",
+          "label": "Educational project certificate; not an accredited professional qualification"
+        },
+        "note": "Correct fixture answers submitted by rehearsal script; no human learning outcome claimed."
+      }
+    },
+    {
+      "step": 13,
+      "action": "Reject unauthorized learner security access",
+      "result": "passed",
+      "evidence": {
+        "denied": true
+      }
+    },
+    {
+      "step": 14,
+      "action": "Restart persistence",
+      "result": "passed",
+      "evidence": {
+        "events": 500,
+        "certificate": 1
+      }
+    },
+    {
+      "step": 15,
+      "action": "Restore and sign in again",
+      "result": "passed",
+      "evidence": {
+        "devices": 50,
+        "safety_copy_exists": true
+      }
+    }
+  ],
+  "pending": [
+    "Interactive Windows login and navigation acceptance",
+    "Password-lab interaction",
+    "PDF visual review",
+    "Installer extraction and clean-machine launch"
+  ]
+}

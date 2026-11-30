@@ -1,0 +1,127 @@
+[
+  {
+    "role": "Administrator",
+    "page": "Overview",
+    "result": "rendered"
+  },
+  {
+    "role": "Administrator",
+    "page": "Devices",
+    "result": "rendered"
+  },
+  {
+    "role": "Administrator",
+    "page": "Events",
+    "result": "rendered"
+  },
+  {
+    "role": "Administrator",
+    "page": "Alerts",
+    "result": "rendered"
+  },
+  {
+    "role": "Administrator",
+    "page": "Incidents",
+    "result": "rendered"
+  },
+  {
+    "role": "Administrator",
+    "page": "Network topology",
+    "result": "rendered"
+  },
+  {
+    "role": "Administrator",
+    "page": "Detection rules",
+    "result": "rendered"
+  },
+  {
+    "role": "Administrator",
+    "page": "Anomaly analysis",
+    "result": "rendered"
+  },
+  {
+    "role": "Administrator",
+    "page": "Risk intelligence",
+    "result": "rendered"
+  },
+  {
+    "role": "Administrator",
+    "page": "Response playbooks",
+    "result": "rendered"
+  },
+  {
+    "role": "Administrator",
+    "page": "Response history",
+    "result": "rendered"
+  },
+  {
+    "role": "Administrator",
+    "page": "Policies",
+    "result": "rendered"
+  },
+  {
+    "role": "Administrator",
+    "page": "Training academy",
+    "result": "rendered"
+  },
+  {
+    "role": "Administrator",
+    "page": "Password education",
+    "result": "rendered"
+  },
+  {
+    "role": "Administrator",
+    "page": "Certificates",
+    "result": "rendered"
+  },
+  {
+    "role": "Administrator",
+    "page": "AI assistant",
+    "result": "rendered"
+  },
+  {
+    "role": "Administrator",
+    "page": "Audit history",
+    "result": "rendered"
+  },
+  {
+    "role": "Administrator",
+    "page": "User management",
+    "result": "rendered"
+  },
+  {
+    "role": "Administrator",
+    "page": "System health",
+    "result": "rendered"
+  },
+  {
+    "role": "Administrator",
+    "page": "Settings & recovery",
+    "result": "rendered"
+  },
+  {
+    "role": "Security analyst",
+    "page": "Role shell",
+    "result": "rendered"
+  },
+  {
+    "role": "Incident responder",
+    "page": "Role shell",
+    "result": "rendered"
+  },
+  {
+    "role": "Compliance officer",
+    "page": "Role shell",
+    "result": "rendered"
+  },
+  {
+    "role": "Learner",
+    "page": "Role shell",
+    "result": "rendered"
+  },
+  {
+    "role": "Auditor",
+    "page": "Role shell",
+    "result": "rendered"
+  }
+]

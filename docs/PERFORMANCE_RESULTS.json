@@ -1,0 +1,46 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.17",
+  "measurements": [
+    {
+      "events": 500,
+      "devices": 50,
+      "import_result": {
+        "inserted": 500,
+        "duplicates": 0,
+        "errors": [],
+        "duration_seconds": 0.0177,
+        "events_per_second": 28184.42
+      },
+      "dashboard_query_seconds": 0.0019406999927014112,
+      "database_bytes": 364544
+    },
+    {
+      "events": 10000,
+      "devices": 500,
+      "import_result": {
+        "inserted": 10000,
+        "duplicates": 0,
+        "errors": [],
+        "duration_seconds": 0.2181,
+        "events_per_second": 45860.26
+      },
+      "dashboard_query_seconds": 0.009401699993759394,
+      "database_bytes": 2478080
+    },
+    {
+      "events": 100000,
+      "devices": 500,
+      "import_result": {
+        "inserted": 100000,
+        "duplicates": 0,
+        "errors": [],
+        "duration_seconds": 3.8998,
+        "events_per_second": 25642.6
+      },
+      "dashboard_query_seconds": 0.08710059989243746,
+      "database_bytes": 21921792
+    }
+  ],
+  "limitations": "Wall-clock application timings on this host. GPU, CPU, RAM telemetry and interactive dashboard latency are not measured."
+}

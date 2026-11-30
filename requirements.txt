@@ -1,0 +1,1 @@
+# No external Python packages. CPython 3.13 standard library with Tk is required for source execution.

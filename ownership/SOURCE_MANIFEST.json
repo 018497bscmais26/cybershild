@@ -1,0 +1,366 @@
+[
+  {
+    "path": ".gitignore",
+    "bytes": 59,
+    "sha256": "f4977ec2c03eb927f80c6854a4010c05f064eb605585dc92950103387d6084f8",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "AI_AGENTS.md",
+    "bytes": 381,
+    "sha256": "2c8ffd871144bf90a5169e9307f333c3d41d78647605f175038a97b923ba8e6c",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "ALGORITHMS.md",
+    "bytes": 2638,
+    "sha256": "2b1252fe0258053c2d1d5ea2b199911d9a1d6863c211e2e5024a6799b37e3a02",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "API_DOCUMENTATION.md",
+    "bytes": 2980,
+    "sha256": "1a5ed183e174ac7607d9c6da26b9dd4afff858d080a4e240ab18d2b2aa22247a",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "ARCHITECTURE.md",
+    "bytes": 3422,
+    "sha256": "6eea870aea552ea1798f7837cfc75a08edd6062f943465f12b213657c5103798",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "backend/__init__.py",
+    "bytes": 48,
+    "sha256": "c259830aeceb536c97d91fd4f1687ed82090af844aa3ea6507f8a73c8d688dd7",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "backend/data.py",
+    "bytes": 4843,
+    "sha256": "3c73a8e46612cc42e3ade7b7d1e404bbe0f931b1c4268505662775fb2938c1b7",
+    "assigned_review_owner": "Talha",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "backend/intelligence.py",
+    "bytes": 4226,
+    "sha256": "85aeb67a5a27798a6cb89a98fb6fd87150bf588fb1c65ef13d231c4078370702",
+    "assigned_review_owner": "Abdullah",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "backend/reporting.py",
+    "bytes": 3725,
+    "sha256": "665d892cd54a1e38253df8d840c15071f7453a086aab3386875a17cf47903d26",
+    "assigned_review_owner": "Talha",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "backend/service.py",
+    "bytes": 43617,
+    "sha256": "105bf0a2a0036a9b23cff97a3b03c576321034a9b6a67bbdea861a833e6d9422",
+    "assigned_review_owner": "Syed Saleh (service/storage), Abdullah (detection), Talha (operations)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "BUG_REGISTER.md",
+    "bytes": 1574,
+    "sha256": "0878a83e63933f564d3309cf2ebdf37163f6afd802687ff7fc1df8a5e36633bc",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "BUILD_WINDOWS.bat",
+    "bytes": 78,
+    "sha256": "81fce6389b176170bf49e3d08a7f156d365d19e074949a27ed60386ecc046927",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "BUILD_WINDOWS.ps1",
+    "bytes": 162,
+    "sha256": "1ac9ddfdae9fe438cdd4794ea3eaa6a5875149864f9de4d8c5666c12a4499eb0",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "CONTRIBUTION_MANIFEST.md",
+    "bytes": 1827,
+    "sha256": "019a9301bf176a4ae1721c6691593d71d874342925e35fa9830b47d8824fe06f",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "DATABASE_SCHEMA.md",
+    "bytes": 5103,
+    "sha256": "1be6cadafba51ab802bf28210b19856f8a127e7db55e2998ab7aabbcc2df84a0",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "datasets/events_500.json",
+    "bytes": 142909,
+    "sha256": "a6157926b388c341b3574c447e78cf473e326eb82e8e0069149dfa8c19e3356a",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "desktop/__init__.py",
+    "bytes": 40,
+    "sha256": "3c681459e1a21ad5a816af0eb7e480b16c9cd1b22dcfe23fa165d13999bb604c",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "desktop/app.py",
+    "bytes": 38704,
+    "sha256": "e4f0813d2d22611b9484ab6f6ecbc6f34d87278a9f7cc310e6053bd1a77b8426",
+    "assigned_review_owner": "Faisal",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "desktop/Launcher.cs",
+    "bytes": 1603,
+    "sha256": "eb6fa629d532d7e179fdb477b61a59de51118a52b1b28f6ceb7f9a2f8999c71f",
+    "assigned_review_owner": "Talha",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "desktop/Setup.cs",
+    "bytes": 2904,
+    "sha256": "4054c08b12f0cce17fb16673bdd5c0d30939f30e99aafc671c38969f52afb4c5",
+    "assigned_review_owner": "Talha",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "docs/ACCEPTANCE_REHEARSAL.json",
+    "bytes": 5430,
+    "sha256": "e8a30b39612b7f807056d95e7b69407b8d0ee2ac146229171a5f6c15d619f9d4",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "docs/AI_PROMPT_LOG.md",
+    "bytes": 444,
+    "sha256": "597ee1d6589249099f71772a307d65e112963baff802e149897c13d69c2c732d",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "docs/DAILY_PROGRESS_TEMPLATE.md",
+    "bytes": 796,
+    "sha256": "d1a3ea78567c0d80a5e360f2e8dd8f973b4f628526a6b9393d23b7944d74e173",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "docs/DEMONSTRATION_PLAN.md",
+    "bytes": 1674,
+    "sha256": "cb6128e7e80d5c6c8f11bf307586978706aeb64760b05a85b5a874fe64a606fd",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "docs/INITIAL_INSPECTION.md",
+    "bytes": 2290,
+    "sha256": "d33580033a9bcd6367490590e84f60e20c194ab6fff46b41da74293927cc5356",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "docs/PERFORMANCE_RESULTS.json",
+    "bytes": 1255,
+    "sha256": "af7399256e4caa52d163399769e138127b6065e60303b2c4d4f3e17c805a6743",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "docs/PRESENTATION_OUTLINE.md",
+    "bytes": 1699,
+    "sha256": "c0295a6d2eac51b57b3696a49a9f81f5d69b0359167c2b70bbd5eff4afe3b27a",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "docs/PRODUCT_REQUIREMENTS.md",
+    "bytes": 6252,
+    "sha256": "9ff36eae64ddc05b4b0250e15f400a5aa9a8e1f651fa294cfc25d5d166dd7a38",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "docs/UI_CHECK_RESULTS.json",
+    "bytes": 2414,
+    "sha256": "3164a584d0eb14404279926bd19d23371231ca10ec6097abd154797813d9c590",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "docs/UNIT_TEST_OUTPUT.txt",
+    "bytes": 9009,
+    "sha256": "52fab30613e9dca7811608b727e6f4d743dbe0be854735c6f6c67d6ead0488b3",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "docs/VIVA_PREPARATION.md",
+    "bytes": 1795,
+    "sha256": "3282b7b61299229055dc488e54fba75f265191f86bf50643c80c867745308fa4",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "KNOWN_LIMITATIONS.md",
+    "bytes": 5398,
+    "sha256": "32383f97e1378bfa31ba4bbcb6176b26960476447622a855cf4a08d6409b5c22",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "main.py",
+    "bytes": 68,
+    "sha256": "7eed9f519fec1f635fc516930e03ec10bf7ec86e531964ed7f6143d60addcdb3",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "PERFORMANCE_REPORT.md",
+    "bytes": 833,
+    "sha256": "fba591d69f952506b964c7914cc58bb1174d866e6df6fbf17e936b21ebc2a7cd",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "PROGRESS.md",
+    "bytes": 2016,
+    "sha256": "9761fd513669313b0fcad1697ab080ef94490b52f58470c9b23e75eca636422c",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "README.md",
+    "bytes": 2671,
+    "sha256": "a186215d4f97bfd349d8871859e81e225fbc95f0e50ff4b72495ccb61a08cbdb",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 103,
+    "sha256": "d34125d09d1973d336038ec91d1925988402e53367ea6b7bc415f9781f6d8e2a",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "REQUIREMENTS_TRACEABILITY.md",
+    "bytes": 2926,
+    "sha256": "ef49fd31ec7178447829128a1979b4d8fcea97f30605c5300a6af54c327dec15",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "RUN_DEVELOPMENT.bat",
+    "bytes": 61,
+    "sha256": "0ab6dd77b79befea56da5d19c3daa5ef5864121cdeaec57fb5825b895f3f714c",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "RUN_TESTS.bat",
+    "bytes": 70,
+    "sha256": "e32c2bc949a6c13992c60c7146913868f9b0e5bf9ee5a1da1570618197ad9621",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "scripts/acceptance.py",
+    "bytes": 5454,
+    "sha256": "716d8e591a0081e286b4b745cc0fe64c30b93b299e33fd2c97d394143ec4760f",
+    "assigned_review_owner": "Talha",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "scripts/benchmark.py",
+    "bytes": 1432,
+    "sha256": "cfdb1f1affa5b50625358fd66af860b75aabda40200433ab6b405e8a5a03db24",
+    "assigned_review_owner": "Talha",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "scripts/build_windows.py",
+    "bytes": 3444,
+    "sha256": "1abef7048e03886ba8d279d3a9dd58edde59774fa233158eabdaae64ee8b0961",
+    "assigned_review_owner": "Talha",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "scripts/finalize_release.py",
+    "bytes": 8270,
+    "sha256": "eaf73d42ee96fed8d578d3316a45331b552f31cccabaafdaa86d209b3cab3552",
+    "assigned_review_owner": "Talha",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "scripts/generate_dataset.py",
+    "bytes": 678,
+    "sha256": "ca5d23abfd7367331d718b1eafffb04854d8285948383c1027a3f3dd80c3e6c1",
+    "assigned_review_owner": "Talha",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "scripts/ui_check.py",
+    "bytes": 2390,
+    "sha256": "a460dade75aa37ecb35a1ccc93b27ae25c89c5a4250b76b491dac942e15325d3",
+    "assigned_review_owner": "Talha",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "SECURITY_MODEL.md",
+    "bytes": 1800,
+    "sha256": "677f3bc32cb863d8862595813b00cd5c8be25089e9919e5a8caa1ae60688d6a1",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "START_HERE.md",
+    "bytes": 4667,
+    "sha256": "6a9e1d34aaf6564a769244ee74097dc6315d494bbd269eb6888823de920d9c5a",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "TEST_RESULTS.md",
+    "bytes": 1467,
+    "sha256": "e638a74932f20182a637ab849dc5c17a0724ee96529cb48456a56be4e8802fb8",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "tests/__init__.py",
+    "bytes": 49,
+    "sha256": "5debd36ef1e6bfa522a526ccd343d250b624b1b63f7cfa6ebeb09e5ff42e2d07",
+    "assigned_review_owner": "Talha",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "tests/test_service.py",
+    "bytes": 20502,
+    "sha256": "e9f35bf557e8791437b3d9f0a7c76a3e7dd53196c9e388bf06d0d044bd18e0ad",
+    "assigned_review_owner": "Talha",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  },
+  {
+    "path": "THIRD_PARTY_LICENSES.md",
+    "bytes": 1237,
+    "sha256": "2e280e6ce346245e1d87180afec5b9fea3f50f1ade15f5427eac3b8d6bca3bbf",
+    "assigned_review_owner": "Abdullah (shared integration)",
+    "authorship": "AI-assisted implementation; human contribution not certified"
+  }
+]

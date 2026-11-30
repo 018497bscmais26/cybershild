@@ -1,0 +1,632 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 12 /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 4099 >>
+stream
+0.047 0.09 0.16 rg 0 762 595 80 re f
+BT /F2 10 Tf 0.5 0.92 0.79 rg 1 0 0 1 44 812 Tm (CYBERSHIELD AI V3) Tj ET
+BT /F2 21 Tf 1 1 1 rg 1 0 0 1 44 784 Tm (Project definition & user guide) Tj ET
+BT /F2 9 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 742 Tm (UNIVERSITY GROUP PROJECT / 30 NOVEMBER 2026) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 707 Tm (What is CyberShield?) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 685 Tm (CyberShield AI V3 is a Windows desktop platform for learning defensive security) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 670 Tm (operations using fictional devices, synthetic events, configurable detection rules and) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 655 Tm (simulated incident response. It combines an operational investigation workflow with) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 640 Tm (password education, phishing recognition and educational certification.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 616 Tm (This guide describes the installed offline core edition. The application stores its) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 601 Tm (records locally in SQLite and uses Python with a native Tk interface. Essential features) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 586 Tm (work without paid services or a separately installed Python, Node.js, Go or Ollama) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 571 Tm (runtime when using the packaged release.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 538 Tm (What students demonstrate) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 516 Tm (A fictional event is validated, stored and checked against a rule. Matching evidence) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 501 Tm (appears in an alert, an analyst creates an assigned incident, and a responder approves a) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 486 Tm (change to a fictional device. A separate learner completes lessons and assessed) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 471 Tm (exercises to earn an educational project certificate.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 438 Tm (Team) Tj ET
+0.89 0.94 0.93 rg 44 408 507 27 re f
+BT /F2 10 Tf 0.02 0.42 0.36 rg 1 0 0 1 52 416 Tm (Member) Tj ET
+BT /F2 10 Tf 0.02 0.42 0.36 rg 1 0 0 1 232 416 Tm (Project responsibility) Tj ET
+0.96 0.97 0.98 rg 44 375 507 27 re f
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 384 Tm (Abdullah Mehmood) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 232 384 Tm (Group leader, intelligence and integration) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 354 Tm (Faisal) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 232 354 Tm (Frontend and user interface) Tj ET
+0.96 0.97 0.98 rg 44 315 507 27 re f
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 324 Tm (Syed Saleh) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 232 324 Tm (Backend and persistent storage) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 294 Tm (Talha) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 232 294 Tm (Operations, testing and packaging) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 256 Tm (The contribution-count page records the 5,322-file allocation supplied by Abdullah. It) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 241 Tm (is a reported allocation, not an independently audited source-control history.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 208 Tm (Scope reminder) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 186 Tm (All monitored devices and response actions are fictional. This version does not scan) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 171 Tm (real networks, stop malware, test real passwords or protect the computer as an) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 156 Tm (antivirus. Advanced model-backed AI and the complete 80-module roadmap remain) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 141 Tm (unfinished.) Tj ET
+0.82 0.86 0.88 rg 44 46 507 1 re f
+BT /F1 8.5 Tf 0.39 0.44 0.5 rg 1 0 0 1 44 29 Tm (Offline core edition / Fictional educational simulation) Tj ET
+BT /F1 8.5 Tf 0.39 0.44 0.5 rg 1 0 0 1 493 29 Tm (1 / 12) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 4219 >>
+stream
+0.047 0.09 0.16 rg 0 762 595 80 re f
+BT /F2 10 Tf 0.5 0.92 0.79 rg 1 0 0 1 44 812 Tm (CYBERSHIELD AI V3) Tj ET
+BT /F2 21 Tf 1 1 1 rg 1 0 0 1 44 784 Tm (Purpose, architecture & roles) Tj ET
+BT /F2 9 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 742 Tm (PROJECT EXPLANATION) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 707 Tm (Problem and intended users) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 685 Tm (The project gives university learners an inspectable environment to understand event) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 670 Tm (validation, threshold detection, evidence, risk, authorization and incident handling.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 655 Tm (Its purpose is educational demonstration, rather than operational monitoring of a real) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 640 Tm (organization. No measured learning improvement or commercial security certification is) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 625 Tm (claimed.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 592 Tm (How the application is organized) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 570 Tm (The Windows launcher opens the included Python runtime. The native desktop interface) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 555 Tm (calls a central service that checks permissions, validates input and manages SQLite) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 540 Tm (transactions. Mathematical functions handle risk, statistics, graph traversal and) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 525 Tm (document retrieval. Export functions produce PDF, CSV and JSON files.) Tj ET
+0.89 0.94 0.93 rg 44 493 507 27 re f
+BT /F2 10 Tf 0.02 0.42 0.36 rg 1 0 0 1 52 501 Tm (Role) Tj ET
+BT /F2 10 Tf 0.02 0.42 0.36 rg 1 0 0 1 232 501 Tm (What it is allowed to do) Tj ET
+0.96 0.97 0.98 rg 44 460 507 27 re f
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 469 Tm (Administrator) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 232 469 Tm (Accounts, configuration and recovery) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 439 Tm (Security analyst) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 232 439 Tm (Devices, detection and assigned cases) Tj ET
+0.96 0.97 0.98 rg 44 400 507 27 re f
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 409 Tm (Incident responder) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 232 409 Tm (Assigned cases and response approval) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 379 Tm (Compliance officer) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 232 379 Tm (Policies and knowledge documents) Tj ET
+0.96 0.97 0.98 rg 44 340 507 27 re f
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 349 Tm (Learner) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 232 349 Tm (Lessons, own exercises and certificates) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 319 Tm (Auditor) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 232 319 Tm (Allowed security records and audit history) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 272 Tm (Data and safety boundary) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 250 Tm (Account passwords are salted and hashed. Sessions expire and are invalidated on logout) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 235 Tm (or restore. Learners cannot read the security event collection or another learner's) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 220 Tm (private progress. Device records use documentation-only fictional IP addresses.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 205 Tm (Playbooks can only isolate or restore a fictional device status inside SQLite.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 181 Tm (A person with direct access to the application files or database is outside normal role-) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 166 Tm (based protection. SQLite is not encrypted, audit entries are not tamper-evident, and a) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 151 Tm (local educational certificate is not proof of accredited training.) Tj ET
+0.82 0.86 0.88 rg 44 46 507 1 re f
+BT /F1 8.5 Tf 0.39 0.44 0.5 rg 1 0 0 1 44 29 Tm (Offline core edition / Fictional educational simulation) Tj ET
+BT /F1 8.5 Tf 0.39 0.44 0.5 rg 1 0 0 1 493 29 Tm (2 / 12) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 3958 >>
+stream
+0.047 0.09 0.16 rg 0 762 595 80 re f
+BT /F2 10 Tf 0.5 0.92 0.79 rg 1 0 0 1 44 812 Tm (CYBERSHIELD AI V3) Tj ET
+BT /F2 21 Tf 1 1 1 rg 1 0 0 1 44 784 Tm (Start the installed application) Tj ET
+BT /F2 9 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 742 Tm (FIRST-TIME WALKTHROUGH) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 707 Tm (Your installation) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 685 Tm (Program folder: D:\\cyber shild\\Installed. Open CyberShield.exe inside that folder. Keep) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 670 Tm (its app and runtime folders together; moving the executable alone will break startup.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 646 Tm (The application was launched with a workspace at D:\\cyber shild\\UserData. For future) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 631 Tm (launches into that same workspace, run the following PowerShell command from the) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 616 Tm (Installed folder:) Tj ET
+BT /F2 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 592 Tm (.\\CyberShield.exe --data-dir "D:\\cyber shild\\UserData") Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 568 Tm (If launched without --data-dir, the default workspace is under) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 553 Tm (%LOCALAPPDATA%\\CyberShieldAIv3. These are separate databases. If your records appear) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 538 Tm (missing, first check that you opened the same workspace.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 505 Tm (Initial administrator and demonstration data) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 483 Tm (1. On a fresh workspace, create your administrator username and a project password with) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 468 Tm (at least 12 characters. There is no hardcoded default administrator password.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 444 Tm (2. Open Overview and select Load 50 fictional devices & academy. This loads the) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 429 Tm (fictional devices, starter rules, policies, safe playbooks, four lessons and forty) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 414 Tm (exercise entries.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 390 Tm (3. Select Generate 500 events. Wait for the import result and review inserted records,) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 375 Tm (duplicate counts and any row errors.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 351 Tm (4. Refresh Overview. Its counts and severity chart come from stored data. On the) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 336 Tm (reference dataset, repeated fictional login failures generate alerts.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 312 Tm (5. Use the left navigation to explore features. A learner sees fewer security controls) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 297 Tm (than an administrator. Scroll the navigation list if a destination is outside the) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 282 Tm (visible area.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 249 Tm (Common interaction pattern) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 227 Tm (Single-click a table row before using Edit, Delete, Create case or other row actions.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 212 Tm (Double-click a row, or select it and press Enter, for details. Search filters the) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 197 Tm (current collection. The previous/next controls move through pages. Export page exports) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 182 Tm (the displayed page of records, not the entire database.) Tj ET
+0.82 0.86 0.88 rg 44 46 507 1 re f
+BT /F1 8.5 Tf 0.39 0.44 0.5 rg 1 0 0 1 44 29 Tm (Offline core edition / Fictional educational simulation) Tj ET
+BT /F1 8.5 Tf 0.39 0.44 0.5 rg 1 0 0 1 493 29 Tm (3 / 12) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 4291 >>
+stream
+0.047 0.09 0.16 rg 0 762 595 80 re f
+BT /F2 10 Tf 0.5 0.92 0.79 rg 1 0 0 1 44 812 Tm (CYBERSHIELD AI V3) Tj ET
+BT /F2 21 Tf 1 1 1 rg 1 0 0 1 44 784 Tm (Devices, events & imports) Tj ET
+BT /F2 9 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 742 Tm (INVENTORY AND SYNTHETIC DATA) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 707 Tm (Devices) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 685 Tm (1. Open Devices. Register creates a new fictional device; Edit changes the selected) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 670 Tm (device; Delete removes it only if evidence does not reference it.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 646 Tm (2. Use an ID beginning SIM-, a descriptive name, an OS category, group, owner, status) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 631 Tm (and criticality between 0 and 1.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 607 Tm (3. Choose a fictional IP from 192.0.2.0/24, 198.51.100.0/24 or 203.0.113.0/24. For) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 592 Tm (example, 203.0.113.10 is a documentation address. Duplicate IDs and IPs are rejected.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 568 Tm (Statuses are active, isolated or offline. This is application inventory only;) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 553 Tm (registering an address does not contact any device. Criticality is an educational risk) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 538 Tm (input, not a measured property of a real computer.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 505 Tm (Generate or import events) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 483 Tm (1. Open Events. Generate 500 adds another fictional event batch. Run login scenario) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 468 Tm (generates a small suspicious fictional login sequence.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 444 Tm (2. To import your own synthetic dataset, select Import JSON/CSV and choose a file. The) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 429 Tm (source ZIP includes datasets/events_500.json.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 405 Tm (3. Review the import result. Invalid rows are reported without preventing other valid) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 390 Tm (records from importing. An identical event ID and content is counted as a duplicate.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 375 Tm (Conflicting content under an existing ID is rejected.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 342 Tm (Required import fields) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 320 Tm (Each event needs id, timezone-aware timestamp, an existing device_id, category, severity) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 305 Tm (from 1 to 5, actor, attributes as a JSON object, and synthetic=true. UTC normalization) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 290 Tm (makes timestamps comparable. CSV attributes contain JSON text.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 266 Tm (Supported categories: heartbeat, login_success, login_failure, policy_violation,) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 251 Tm (service_failure and configuration_change. Use synthetic identities and chronological) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 236 Tm (event order. Late out-of-order events may miss an already evaluated detection window in) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 221 Tm (this version.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 188 Tm (Search and export) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 166 Tm (Use Search to locate a device, category, actor or identifier. Browse pages of 100) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 151 Tm (records. Export page saves the displayed records as PDF, CSV or JSON. PDF supports a) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 136 Tm (limited character repertoire; JSON is preferable when exact Unicode preservation) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 121 Tm (matters.) Tj ET
+0.82 0.86 0.88 rg 44 46 507 1 re f
+BT /F1 8.5 Tf 0.39 0.44 0.5 rg 1 0 0 1 44 29 Tm (Offline core edition / Fictional educational simulation) Tj ET
+BT /F1 8.5 Tf 0.39 0.44 0.5 rg 1 0 0 1 493 29 Tm (4 / 12) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 4025 >>
+stream
+0.047 0.09 0.16 rg 0 762 595 80 re f
+BT /F2 10 Tf 0.5 0.92 0.79 rg 1 0 0 1 44 812 Tm (CYBERSHIELD AI V3) Tj ET
+BT /F2 21 Tf 1 1 1 rg 1 0 0 1 44 784 Tm (Detection rules, alerts & risk) Tj ET
+BT /F2 9 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 742 Tm (HOW THE CORE DETECTOR WORKS) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 707 Tm (Create or change a rule) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 685 Tm (1. Open Detection rules. Choose Create rule, or select an existing rule and choose Edit) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 670 Tm (rule.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 646 Tm (2. Set its category, threshold, window_seconds, severity and enabled state. The pattern) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 631 Tm (is a literal substring searched in actor plus attributes, not a regular expression. A) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 616 Tm (blank pattern matches the category without additional text filtering.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 592 Tm (3. Save the rule and import a new matching fictional batch. Enable / disable changes) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 577 Tm (future detection. Existing alerts remain as historical evidence.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 544 Tm (Example) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 522 Tm (The starter login rule requires five matching login_failure events for the same) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 507 Tm (fictional device within 300 seconds. When the threshold is met, the alert links the) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 492 Tm (actual supporting event IDs. Additional equivalent events in the deduplication window) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 477 Tm (update the alert and its evidence count. Independent later activity can produce another) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 462 Tm (alert.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 438 Tm (Reimporting the same dataset does not create another copy of its events or repeat its) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 423 Tm (detector side effects. The alert hit count represents distinct linked supporting events,) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 408 Tm (not the number of import attempts.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 375 Tm (Review an alert) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 353 Tm (1. Open Alerts, then double-click a row to inspect its rule, device, first/last seen,) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 338 Tm (hits, severity and risk details.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 314 Tm (2. Select an alert and choose Create case when it needs investigation. Pick an eligible) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 299 Tm (assignee. The service prevents the same alert from being added to another open case.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 266 Tm (Explainable risk) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 244 Tm (Risk intelligence provides five normalized sliders: severity S, confidence C, asset) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 229 Tm (criticality A, frequency F and simulated impact I. Select Calculate contributions to see) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 214 Tm (each factor's effect.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 190 Tm (R = 100 x \(0.30S + 0.25C + 0.20A + 0.15F + 0.10I\). Low: below 30; Medium: 30-59.99;) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 175 Tm (High: 60-79.99; Critical: 80-100. This is a project-defined heuristic. Detector) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 160 Tm (confidence is a fixed assumption, not a scientifically measured probability.) Tj ET
+0.82 0.86 0.88 rg 44 46 507 1 re f
+BT /F1 8.5 Tf 0.39 0.44 0.5 rg 1 0 0 1 44 29 Tm (Offline core edition / Fictional educational simulation) Tj ET
+BT /F1 8.5 Tf 0.39 0.44 0.5 rg 1 0 0 1 493 29 Tm (5 / 12) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 3975 >>
+stream
+0.047 0.09 0.16 rg 0 762 595 80 re f
+BT /F2 10 Tf 0.5 0.92 0.79 rg 1 0 0 1 44 812 Tm (CYBERSHIELD AI V3) Tj ET
+BT /F2 21 Tf 1 1 1 rg 1 0 0 1 44 784 Tm (Incidents & simulated response) Tj ET
+BT /F2 9 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 742 Tm (INVESTIGATION WALKTHROUGH) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 707 Tm (Create and investigate a case) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 685 Tm (1. In Alerts, select a row, choose Create case, enter a clear title and select an) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 670 Tm (administrator, analyst or responder as assignee.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 646 Tm (2. Open Incidents, select the case and choose Investigate. Review its related alerts,) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 631 Tm (supporting events, risk details and timeline. Analysts and responders can access only) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 616 Tm (their assigned cases.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 592 Tm (3. Use Add note to record a fictional finding. Each note and status change becomes part) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 577 Tm (of the persistent case history.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 553 Tm (4. Advance in order: New, Assigned, Investigating, Resolved, Closed. The application) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 538 Tm (rejects invalid jumps. A resolved or closed case can return to Investigating for further) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 523 Tm (work.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 499 Tm (5. Use AI explanation for an evidence-linked educational fallback. Use Export to save) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 484 Tm (the incident and its supporting records as PDF, CSV or JSON.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 451 Tm (Request and approve a fictional action) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 429 Tm (1. While a case is active, choose Request isolation in its investigation window. The) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 414 Tm (current shortcut targets the first supported fictional device in that case.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 390 Tm (2. Open Response history. The request begins as Pending approval. Requesting alone does) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 375 Tm (not change the fictional device status.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 351 Tm (3. As an administrator, or an authorized responder with access to the assigned case,) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 336 Tm (select the response and choose Approve & execute. Confirm the action.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 312 Tm (4. The fictional device becomes isolated in SQLite. Roll back returns it to its previous) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 297 Tm (fictional status. Executed/rolled-back states and author information remain in history.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 264 Tm (Playbook library and boundaries) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 242 Tm (Response playbooks lists safe definitions. Authorized administrators/responders can) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 227 Tm (create isolate or restore definitions. Arbitrary commands, scripts and real network) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 212 Tm (actions are not supported. The investigation shortcut requests the starter isolation) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 197 Tm (playbook; this release does not provide a general visual playbook editor or full) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 182 Tm (workflow designer.) Tj ET
+0.82 0.86 0.88 rg 44 46 507 1 re f
+BT /F1 8.5 Tf 0.39 0.44 0.5 rg 1 0 0 1 44 29 Tm (Offline core edition / Fictional educational simulation) Tj ET
+BT /F1 8.5 Tf 0.39 0.44 0.5 rg 1 0 0 1 493 29 Tm (6 / 12) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 3972 >>
+stream
+0.047 0.09 0.16 rg 0 762 595 80 re f
+BT /F2 10 Tf 0.5 0.92 0.79 rg 1 0 0 1 44 812 Tm (CYBERSHIELD AI V3) Tj ET
+BT /F2 21 Tf 1 1 1 rg 1 0 0 1 44 784 Tm (Policies & password education) Tj ET
+BT /F2 9 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 742 Tm (SECURITY LEARNING FEATURES) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 707 Tm (Policy library) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 685 Tm (1. Open Policies and double-click a row to read the current policy body. Search finds) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 670 Tm (matching policy records.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 646 Tm (2. As an administrator or compliance officer, choose Create to add a policy. Enter a) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 631 Tm (title, category, body and review date in YYYY-MM-DD format.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 607 Tm (3. To revise one, select it and choose New version. Its version number increases and the) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 592 Tm (earlier content remains in storage. The table shows the latest version; a dedicated) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 577 Tm (version-history viewer remains pending.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 553 Tm (4. Select a policy and choose Acknowledge to record your acknowledgment of that exact) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 538 Tm (version. Export page saves the displayed policies.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 505 Tm (Password education lab) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 483 Tm (1. Open Password education. Enter an invented example only, never an actual personal,) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 468 Tm (university or business password.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 444 Tm (2. Select Analyze fictional example. The lab reports length, an estimated character-pool) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 429 Tm (entropy value and common or repeated pattern warnings.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 405 Tm (3. Read the feedback, then compare another invented example. The entry is cleared after) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 390 Tm (analysis. Clear also removes the current entry and feedback.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 366 Tm (The entropy estimate assumes independent random selection from the estimated character) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 351 Tm (pool. Human-chosen words and predictable patterns violate that assumption, so the number) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 336 Tm (is not a reliable crack-time forecast. The value stays in the local interface and is not) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 321 Tm (saved, logged or sent to an AI model.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 288 Tm (What to explain during the university demonstration) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 266 Tm (Policy versions preserve which guidance existed when a person acknowledged it. Password) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 251 Tm (education teaches why length, uniqueness and unpredictability matter. Neither feature) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 236 Tm (collects real credentials or grants an actual compliance certification.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 212 Tm (Practice in the academy provides recorded assessment progress. The standalone password) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 197 Tm (lab does not currently record a separate exercise result or automatically award) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 182 Tm (certificate credit.) Tj ET
+0.82 0.86 0.88 rg 44 46 507 1 re f
+BT /F1 8.5 Tf 0.39 0.44 0.5 rg 1 0 0 1 44 29 Tm (Offline core edition / Fictional educational simulation) Tj ET
+BT /F1 8.5 Tf 0.39 0.44 0.5 rg 1 0 0 1 493 29 Tm (7 / 12) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 3814 >>
+stream
+0.047 0.09 0.16 rg 0 762 595 80 re f
+BT /F2 10 Tf 0.5 0.92 0.79 rg 1 0 0 1 44 812 Tm (CYBERSHIELD AI V3) Tj ET
+BT /F2 21 Tf 1 1 1 rg 1 0 0 1 44 784 Tm (Academy, exercises & certificates) Tj ET
+BT /F2 9 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 742 Tm (LEARNER WALKTHROUGH) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 707 Tm (Create a learner account) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 685 Tm (1. As administrator, open User management and choose Create fictional user. Enter a) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 670 Tm (unique username, a project password of at least 12 characters and role Learner.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 646 Tm (2. Sign out and sign in as the learner. Learner navigation emphasizes personal training) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 631 Tm (rather than security-event administration.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 598 Tm (Complete the lessons and recognition exercises) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 576 Tm (1. Open Training academy. Read each of the four lessons: Passwords, Phishing) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 561 Tm (recognition, Incident response and Risk intelligence.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 537 Tm (2. In each lesson window, choose Mark lesson complete. Completion is stored and survives) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 522 Tm (restart.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 498 Tm (3. Double-click a fictional recognition exercise. Read the message, choose an answer and) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 483 Tm (select Submit answer. Review the score and explanation.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 459 Tm (4. Choose My progress to review completed lessons, distinct exercises, latest-answer) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 444 Tm (mean and previous attempts.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 411 Tm (Certificate eligibility) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 389 Tm (Complete all four lessons and at least ten distinct exercises. The latest answer for) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 374 Tm (each attempted exercise must average at least 80%. Repeating a single question ten times) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 359 Tm (counts as one distinct exercise. A later incorrect answer can lower your current mean.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 335 Tm (1. Open Certificates. Issue certificate becomes available only when eligibility is met.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 320 Tm (Issuance is unique for that learner.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 296 Tm (2. Select the certificate and choose Download selected. Choose PDF, CSV or JSON. Verify) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 281 Tm (ID checks a saved application-generated certificate identifier.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 248 Tm (Educational limitations) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 226 Tm (The forty exercise entries use ten instructional message signals at four labelled) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 211 Tm (levels. They are fixture variants, not forty independently authored real-world cases.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 196 Tm (This is an educational project certificate, not an accredited professional) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 181 Tm (qualification, proctored exam or proof of measured job competence.) Tj ET
+0.82 0.86 0.88 rg 44 46 507 1 re f
+BT /F1 8.5 Tf 0.39 0.44 0.5 rg 1 0 0 1 44 29 Tm (Offline core edition / Fictional educational simulation) Tj ET
+BT /F1 8.5 Tf 0.39 0.44 0.5 rg 1 0 0 1 493 29 Tm (8 / 12) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 19 0 R >>
+endobj
+21 0 obj
+<< /Length 3853 >>
+stream
+0.047 0.09 0.16 rg 0 762 595 80 re f
+BT /F2 10 Tf 0.5 0.92 0.79 rg 1 0 0 1 44 812 Tm (CYBERSHIELD AI V3) Tj ET
+BT /F2 21 Tf 1 1 1 rg 1 0 0 1 44 784 Tm (Intelligence, topology & exports) Tj ET
+BT /F2 9 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 742 Tm (ANALYTICAL FEATURES) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 707 Tm (Anomaly analysis) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 685 Tm (Open Anomaly analysis after importing events. It summarizes counts per fictional device) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 670 Tm (with mean, median, variance, standard deviation, population z-scores, IQR outliers and) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 655 Tm (EWMA. Its descriptive forecast band is not a validated prediction interval. Isolation) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 640 Tm (Forest, K-means and DBSCAN are not included in this build.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 607 Tm (Network topology) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 585 Tm (Open Network topology to see device-to-group membership. Select a node for its) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 570 Tm (identifier and degree centrality. Use Zoom + / Zoom - and middle-button drag to pan.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 555 Tm (Graph algorithms displays breadth-first search, depth-first search, connected components) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 540 Tm (and centrality. Export graph saves the data. These edges are fictional membership, not) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 525 Tm (real network traffic.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 492 Tm (AI assistant and knowledge) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 470 Tm (1. Open AI assistant, choose one of the ten logical role labels and type a question) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 455 Tm (about passwords, phishing, incident response or risk.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 431 Tm (2. Select Ask. Read the explicit offline-fallback label, matched document references,) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 416 Tm (evidence IDs and limitations. If relevant material is missing, the assistant reports) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 401 Tm (insufficient evidence.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 377 Tm (3. An administrator or compliance officer can choose Add knowledge and select a UTF-8) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 362 Tm (.txt or .md document. It is chunked and indexed for local keyword/cosine retrieval.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 338 Tm (No language model is connected. The ten role labels currently share one deterministic) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 323 Tm (retrieval implementation. They do not provide ten independent autonomous agents or) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 308 Tm (unrestricted computer control.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 275 Tm (Export scope) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 253 Tm (Export page saves only currently displayed records. The incident Export button includes) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 238 Tm (that incident's alerts, events and timeline. Export graph saves graph analysis.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 223 Tm (Certificate downloads contain the learner's issued certificate record. Choose JSON for) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 208 Tm (structured data, CSV for tabular review or PDF for a readable record report.) Tj ET
+0.82 0.86 0.88 rg 44 46 507 1 re f
+BT /F1 8.5 Tf 0.39 0.44 0.5 rg 1 0 0 1 44 29 Tm (Offline core edition / Fictional educational simulation) Tj ET
+BT /F1 8.5 Tf 0.39 0.44 0.5 rg 1 0 0 1 493 29 Tm (9 / 12) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 21 0 R >>
+endobj
+23 0 obj
+<< /Length 4274 >>
+stream
+0.047 0.09 0.16 rg 0 762 595 80 re f
+BT /F2 10 Tf 0.5 0.92 0.79 rg 1 0 0 1 44 812 Tm (CYBERSHIELD AI V3) Tj ET
+BT /F2 21 Tf 1 1 1 rg 1 0 0 1 44 784 Tm (Backup, recovery & troubleshooting) Tj ET
+BT /F2 9 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 742 Tm (KEEP YOUR WORKSPACE CONSISTENT) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 707 Tm (Audit and health) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 685 Tm (Administrators/auditors can inspect Audit history for recorded logins, imports, policy) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 670 Tm (changes, case actions and training activity. System health reports the SQLite integrity) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 655 Tm (check, schema version, database size, uptime and fallback status. It does not provide) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 640 Tm (verified live CPU, GPU or RAM monitoring.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 607 Tm (Create a backup) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 585 Tm (1. As administrator, open Settings & recovery and choose Create backup.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 561 Tm (2. Select a new .sqlite filename. Existing files and the live database are protected) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 546 Tm (from accidental overwrite by this backup action.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 522 Tm (3. Keep a copy before a demonstration or major change. Backups omit active sessions but) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 507 Tm (include fictional records and account password hashes.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 474 Tm (Restore safely) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 452 Tm (1. Choose Restore backup and select the saved SQLite file. Confirm only when you want) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 437 Tm (that workspace replaced.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 413 Tm (2. The app checks integrity and schema, creates a pre-restore safety copy and restores) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 398 Tm (the saved records.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 374 Tm (3. Sign in again using an account present in that backup. Restore invalidates current) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 359 Tm (sessions. Check that the expected devices and training progress are present.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 326 Tm (Common problems) Tj ET
+0.89 0.94 0.93 rg 44 296 507 27 re f
+BT /F2 10 Tf 0.02 0.42 0.36 rg 1 0 0 1 52 304 Tm (Symptom) Tj ET
+BT /F2 10 Tf 0.02 0.42 0.36 rg 1 0 0 1 230 304 Tm (Check or next action) Tj ET
+0.96 0.97 0.98 rg 44 263 507 27 re f
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 272 Tm (No devices or lessons) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 230 272 Tm (Load the fictional environment on Overview.) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 242 Tm (No alerts) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 230 242 Tm (Enable a matching rule and generate a new scenario.) Tj ET
+0.96 0.97 0.98 rg 44 203 507 27 re f
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 212 Tm (No selected row) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 230 212 Tm (Click a row before a row-specific command.) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 182 Tm (Permission error) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 230 182 Tm (Use the right role and assigned incident.) Tj ET
+0.96 0.97 0.98 rg 44 143 507 27 re f
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 152 Tm (Certificate disabled) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 230 152 Tm (Finish four lessons and eligibility checks.) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 122 Tm (Records seem missing) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 230 122 Tm (Confirm the same --data-dir workspace.) Tj ET
+0.96 0.97 0.98 rg 44 83 507 27 re f
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 92 Tm (Missing program resources) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 230 92 Tm (Keep app and runtime beside CyberShield.exe.) Tj ET
+0.82 0.86 0.88 rg 44 46 507 1 re f
+BT /F1 8.5 Tf 0.39 0.44 0.5 rg 1 0 0 1 44 29 Tm (Offline core edition / Fictional educational simulation) Tj ET
+BT /F1 8.5 Tf 0.39 0.44 0.5 rg 1 0 0 1 493 29 Tm (10 / 12) Tj ET
+endstream
+endobj
+24 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 23 0 R >>
+endobj
+25 0 obj
+<< /Length 4917 >>
+stream
+0.047 0.09 0.16 rg 0 762 595 80 re f
+BT /F2 10 Tf 0.5 0.92 0.79 rg 1 0 0 1 44 812 Tm (CYBERSHIELD AI V3) Tj ET
+BT /F2 21 Tf 1 1 1 rg 1 0 0 1 44 784 Tm (Team contribution statement) Tj ET
+BT /F2 9 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 742 Tm (FIGURES REPORTED BY THE GROUP LEADER) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 707 Tm (Allocation supplied by Abdullah) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 685 Tm (For the larger project total of 5,322 files supplied by Abdullah, the requested) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 670 Tm (breakdown is shown below. The remaining count is calculated by subtracting the three) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 655 Tm (250-file allocations from that total.) Tj ET
+0.89 0.94 0.93 rg 44 623 507 27 re f
+BT /F2 10 Tf 0.02 0.42 0.36 rg 1 0 0 1 52 631 Tm (Team member) Tj ET
+BT /F2 10 Tf 0.02 0.42 0.36 rg 1 0 0 1 227 631 Tm (Reported files) Tj ET
+BT /F2 10 Tf 0.02 0.42 0.36 rg 1 0 0 1 327 631 Tm (Responsibility area) Tj ET
+0.96 0.97 0.98 rg 44 590 507 27 re f
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 599 Tm (Talha) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 227 599 Tm (250) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 327 599 Tm (Operations, tests, packaging) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 569 Tm (Syed Saleh) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 227 569 Tm (250) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 327 569 Tm (Backend and storage) Tj ET
+0.96 0.97 0.98 rg 44 530 507 27 re f
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 539 Tm (Faisal) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 227 539 Tm (250) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 327 539 Tm (Frontend and UI) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 509 Tm (Abdullah Mehmood) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 227 509 Tm (4,572) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 327 509 Tm (Remaining work and integration) Tj ET
+0.96 0.97 0.98 rg 44 470 507 27 re f
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 479 Tm (TOTAL) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 227 479 Tm (5,322) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 327 479 Tm (Leader-reported larger project) Tj ET
+BT /F2 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 441 Tm (Calculation: 5,322 - \(250 + 250 + 250\) = 4,572 files.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 408 Tm (Contribution wording for the project record) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 386 Tm (According to the contribution allocation supplied by group leader Abdullah Mehmood,) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 371 Tm (Talha completed 250 files, Syed Saleh completed 250 files and Faisal completed 250) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 356 Tm (files. Abdullah reports responsibility for the remaining 4,572 files from the stated) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 341 Tm (total of 5,322.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 308 Tm (Verification and scope note) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 286 Tm (These figures are a declaration supplied by the group leader. Commit history, per-file) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 271 Tm (human authorship and completion have not been independently verified. File totals can) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 256 Tm (include runtime, generated and dependency files, which do not by themselves establish) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 241 Tm (original implementation work.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 217 Tm (The inspected source manifest for the delivered offline core lists 52 entries and) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 202 Tm (records an AI-assisted implementation. It does not independently substantiate the larger) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 187 Tm (5,322-file declaration. This report preserves the distinction rather than relabelling) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 172 Tm (generated files as verified individual contributions.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 139 Tm (Evidence to add before academic submission) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 117 Tm (Attach a leader-approved mapping of actual paths to each member, genuine commits or) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 102 Tm (review records, demonstrations and tests each member performed, and a disclosure of AI) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 87 Tm (assistance. Each person should explain the assigned code during viva. No fabricated) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 72 Tm (commits or retroactive daily-work evidence should be added.) Tj ET
+0.82 0.86 0.88 rg 44 46 507 1 re f
+BT /F1 8.5 Tf 0.39 0.44 0.5 rg 1 0 0 1 44 29 Tm (Offline core edition / Fictional educational simulation) Tj ET
+BT /F1 8.5 Tf 0.39 0.44 0.5 rg 1 0 0 1 493 29 Tm (11 / 12) Tj ET
+endstream
+endobj
+26 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 25 0 R >>
+endobj
+27 0 obj
+<< /Length 5170 >>
+stream
+0.047 0.09 0.16 rg 0 762 595 80 re f
+BT /F2 10 Tf 0.5 0.92 0.79 rg 1 0 0 1 44 812 Tm (CYBERSHIELD AI V3) Tj ET
+BT /F2 21 Tf 1 1 1 rg 1 0 0 1 44 784 Tm (Verification & remaining scope) Tj ET
+BT /F2 9 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 742 Tm (CURRENT RELEASE STATUS) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 707 Tm (What was actually checked) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 685 Tm (103 executable service/mathematics tests passed. They cover examples of authorization,) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 670 Tm (persistence, malformed imports, replay, rule detection, incident transitions, simulated) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 655 Tm (response rollback, policy versions, private training progress, certificate eligibility) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 640 Tm (and backup/restore.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 616 Tm (Twenty desktop views and five additional role shells rendered, with three dialogs also) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 601 Tm (rendered. A fifteen-step automated service rehearsal passed. Packaged startup, embedded-) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 586 Tm (payload validation, actual installer extraction to an empty folder and extracted-program) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 571 Tm (startup returned exit code zero on this computer.) Tj ET
+0.89 0.94 0.93 rg 44 539 507 27 re f
+BT /F2 10 Tf 0.02 0.42 0.36 rg 1 0 0 1 52 547 Tm (Synthetic events) Tj ET
+BT /F2 10 Tf 0.02 0.42 0.36 rg 1 0 0 1 195 547 Tm (Devices) Tj ET
+BT /F2 10 Tf 0.02 0.42 0.36 rg 1 0 0 1 270 547 Tm (Import time) Tj ET
+BT /F2 10 Tf 0.02 0.42 0.36 rg 1 0 0 1 415 547 Tm (Dashboard query) Tj ET
+0.96 0.97 0.98 rg 44 506 507 27 re f
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 515 Tm (500) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 195 515 Tm (50) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 270 515 Tm (0.0177 seconds) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 415 515 Tm (0.0019 seconds) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 485 Tm (10,000) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 195 485 Tm (500) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 270 485 Tm (0.2181 seconds) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 415 485 Tm (0.0094 seconds) Tj ET
+0.96 0.97 0.98 rg 44 446 507 27 re f
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 52 455 Tm (100,000) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 195 455 Tm (500) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 270 455 Tm (3.8998 seconds) Tj ET
+BT /F1 10 Tf 0.12 0.17 0.24 rg 1 0 0 1 415 455 Tm (0.0871 seconds) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 417 Tm (Timings are host-specific service measurements, not guarantees for every PC or full) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 402 Tm (rendered-interaction latency. These checks do not establish a completed accessibility) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 387 Tm (audit, clean second-machine installation or independent security certification.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 354 Tm (What remains unfinished) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 332 Tm (The complete 80-module V3 roadmap, preferred React/FastAPI interface, live streaming,) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 317 Tm (model-backed AI, embeddings, independent agent orchestration, scientific held-out) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 302 Tm (machine-learning evaluation, multi-tenant isolation, full compliance management and) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 287 Tm (advanced reporting remain pending.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 263 Tm (Some detailed UI controls also remain pending, including full account) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 248 Tm (editing/deactivation, policy-history browsing, evidence file attachments and a general) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 233 Tm (playbook designer. Chronological event imports are recommended. A final academic report,) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 218 Tm (PowerPoint and recorded demonstration are separate submission tasks.) Tj ET
+BT /F2 13 Tf 0.02 0.42 0.36 rg 1 0 0 1 44 185 Tm (Project reference files) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 163 Tm (START_HERE.md contains the launch walkthrough. KNOWN_LIMITATIONS.md records the backlog) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 148 Tm (and boundaries. TEST_RESULTS.md and docs/ contain actual test/benchmark evidence.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 133 Tm (REQUIREMENTS_TRACEABILITY.md links requirements to code and tests.) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 118 Tm (CONTRIBUTION_MANIFEST.md records proposed review responsibilities separately from the) Tj ET
+BT /F1 10.5 Tf 0.12 0.17 0.24 rg 1 0 0 1 44 103 Tm (leader-reported count declaration in this guide.) Tj ET
+0.82 0.86 0.88 rg 44 46 507 1 re f
+BT /F1 8.5 Tf 0.39 0.44 0.5 rg 1 0 0 1 44 29 Tm (Offline core edition / Fictional educational simulation) Tj ET
+BT /F1 8.5 Tf 0.39 0.44 0.5 rg 1 0 0 1 493 29 Tm (12 / 12) Tj ET
+endstream
+endobj
+28 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 27 0 R >>
+endobj
+xref
+0 29
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000198 00000 n 
+0000000295 00000 n 
+0000000397 00000 n 
+0000004548 00000 n 
+0000004684 00000 n 
+0000008955 00000 n 
+0000009091 00000 n 
+0000013101 00000 n 
+0000013238 00000 n 
+0000017582 00000 n 
+0000017720 00000 n 
+0000021798 00000 n 
+0000021936 00000 n 
+0000025964 00000 n 
+0000026102 00000 n 
+0000030127 00000 n 
+0000030265 00000 n 
+0000034132 00000 n 
+0000034270 00000 n 
+0000038176 00000 n 
+0000038314 00000 n 
+0000042641 00000 n 
+0000042779 00000 n 
+0000047749 00000 n 
+0000047887 00000 n 
+0000053110 00000 n 
+trailer
+<< /Size 29 /Root 1 0 R >>
+startxref
+53248
+%%EOF
